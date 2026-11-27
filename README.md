@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TextClean is a private text cleaning service operated by Siddha Tantra Arts AB in Sweden. It offers browser‑based tools to clean and deduplicate text from PDFs, HTML, chat transcripts and more, processing data locally without sending it to a server. The service includes features such as line‑break removal, PDF paragraph repair, citation cleaning, Unicode inspection and HTML stripping, all aimed at preserving original content while improving readability. TextClean is funded by advertising on editorial guides and provides a transparent privacy policy, ensuring no uploaded text is stored or shared.
+TextClean is a private text cleaning service operated by Siddha Tantra Arts AB in Sweden. It provides a browser-based workbench that deterministically cleans copied PDF text, HTML, chat transcripts, and other messy documents. The tool runs locally in the browser, never sending user text to the server, and offers features such as removing invisible characters, deduplicating lines, and preserving original content. It is funded by display advertising on editorial guides and aims to give users clear control over text transformations without compromising privacy.
 
-**Areas:** Company · TextCleaning · BrowserTool · PrivacyFocused · Sweden
+**Areas:** TextCleaning · Privacy · BrowserTool · Sweden · OpenSource
 
 ## TextClean on APIs.io
 
 Everything profiled for TextClean is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/textclean-org/](https://apis.io/providers/textclean-org/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [TextClean API](https://apis.io/apis/textclean-org/textclean-api/) — TextClean provides a browser‑based text cleaning service; the API surface is not publicly documented.
 
 ### Published properties
 
@@ -96,25 +100,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 13.4** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 14.3** — emerging · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 44.6 |
+| Discoverability | 53.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 33.3 |
 | Access clarity | 17.0 |
 
-**Agent readiness 4.1** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -123,7 +127,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -133,9 +137,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
